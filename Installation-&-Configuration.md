@@ -49,7 +49,7 @@ $ touch /path/to/src1/.backup_valid
 ```
 
 
-#### Test the configuration 
+## Test the configuration 
 
 If you are not already familiar with rsync, this is a little advice on how to configure a first test-run.
 If you run vhpi for the first time you should use the rsync `--dry-run` flag.  That way the backup is just simulated:
@@ -76,7 +76,7 @@ Now you should be ready to test-run vhpi manually like that:
  If the configuration works like expected you should create a cronjob to make your Pi run vhpi automatically. (see the next step.)
  
 
-#### <a name="create_cronjob"></a> Create a cronjob
+## <a name="create_cronjob"></a> Create a cronjob
 
 For most convienice your Pi should create its backups automatically. A good way to make that happen is to create a cronjob, which executes vhpi in an interval.
 
