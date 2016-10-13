@@ -20,5 +20,5 @@ snapshots:
 
 the resulting backup directory structure for `sample/src/dir` will look like this (after some years):
 
-<img src="assets/backup_dest.jpg" alt="Logo" />
+<img src="https://github.com/feluxe/very_hungry_pi/blob/master/assets/backup_dest.jpg" alt="destination" />
 
