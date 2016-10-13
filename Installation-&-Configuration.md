@@ -1,5 +1,5 @@
 
-## Share backup sources of the clients with the Pi:
+## Share backup sources with the Pi:
 
 Your Pi needs access to the directories of each client that you want to backup. Just share/export them with `NFS` or `Samba` (There are plenty tutorials online).
 Perhaps you can backup local directories of your Pi as well. 
