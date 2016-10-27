@@ -1,4 +1,4 @@
-The best approach to share vhpi would be via debian package host, but this seems quite complicated.
+The best approach to share vhpi would be via debian package registry, but it seems quite complicated to get there.
 
 Alternatives:
 
