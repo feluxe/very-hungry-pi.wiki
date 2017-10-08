@@ -18,4 +18,4 @@ NOTICE: Replace the version num with the one you need.
     $ make
     $ sudo make install
 
-You should now be able to access the new version from your terminal like with this command `python3.6`. Pip should be available via this command `pip3.6`.
+You should now be able to access the new version from your terminal with this command `python3.6`. Pip should be available via this command `pip3.6`.
