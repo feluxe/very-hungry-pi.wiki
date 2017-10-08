@@ -1,6 +1,4 @@
 
-# Install Python3.6 from source on a Raspberry Pi / Raspbian
-
 ## Prerequisite packages:
 
     $ sudo apt-get install build-essential checkinstall
