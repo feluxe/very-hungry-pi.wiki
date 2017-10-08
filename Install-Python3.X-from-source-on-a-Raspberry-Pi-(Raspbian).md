@@ -1,5 +1,5 @@
 
-Installing a new Version of Python (next to the main one) on a Raspberry Pi is as simple as this:
+Installing a new Version of Python (next to the main one) on a Raspberry Pi:
 
 ### Install Prerequisite Packages:
 
