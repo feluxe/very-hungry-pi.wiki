@@ -4,7 +4,7 @@ Let's say you have a machine called LAPTOP and you want to share the `home` dire
 
 ### The Result
 
-In this tutorial you'll use NFS to share PETER's `home` directory with the Pi, so that it will be available on the PI at `/import/peter/home/` and we'll use `autofs` to automatically mount the `home` directory on the Pi, whenever LAPTOP is available.
+In this tutorial you'll use NFS to share PETER's `home` directory with the Pi, so that it will be available on the PI at `/import/LAPTOP/PETER/home/` and we'll use `autofs` to automatically mount the `home` directory on the Pi, whenever LAPTOP is available.
 
 ### Step by Step Guide
 
