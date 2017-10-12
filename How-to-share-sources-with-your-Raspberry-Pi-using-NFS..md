@@ -22,7 +22,7 @@ Let's say uid and group id for user PETER are `1000`.
 
 Create user PETER on PI:
 
-    $ sudo adduser PETER --uid 2000
+    $ sudo adduser PETER --uid 1000
 
 ### Export `home` dir on LAPTOP
 
