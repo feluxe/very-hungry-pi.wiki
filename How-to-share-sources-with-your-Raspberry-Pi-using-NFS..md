@@ -85,7 +85,7 @@ Set permissions for the import dir:
 
 Open `/etc/auto.master` and add these lines:
 
-    /import/LAPROP/PETER     /etc/auto.LAPTOP --ghost
+    /import/LAPTOP/PETER     /etc/auto.LAPTOP --ghost
 
 Create `/etc/auto.LAPTOP` and add these lines:
 
