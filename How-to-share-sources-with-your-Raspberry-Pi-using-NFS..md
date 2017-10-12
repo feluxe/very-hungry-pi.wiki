@@ -50,9 +50,7 @@ Open `/etc/default/nfs-kernel-server` and add/change these line:
 
 Open `/etc/default/nfs-common` and add/change these line:
 
-    # Do you want to start the idmapd daemon? It is only needed for NFSv4.
     NEED_IDMAPD="YES"
-    # Do you want to start the gssd daemon? It is required for Kerberos mounts.
     NEED_GSSD="NO"
 
 Open `/etc/exports` and add:
