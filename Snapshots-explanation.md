@@ -22,3 +22,4 @@ the resulting backup directory structure for `sample/src/dir` will look like thi
 
 <img src="https://github.com/feluxe/very_hungry_pi/blob/master/assets/backup_dest.jpg" alt="destination" />
 
+Each snapshot directory contains the state of the backup source from a certain point in time.
