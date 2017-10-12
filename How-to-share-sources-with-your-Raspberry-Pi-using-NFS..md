@@ -1,4 +1,4 @@
-### The Situation
+## The Situation
 
 Let's say you have a machine called LAPTOP and you want to share the `home` directory of user PETER with your Pi via NFS (Network File System).
 
