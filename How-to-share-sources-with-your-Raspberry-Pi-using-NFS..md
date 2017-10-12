@@ -97,5 +97,5 @@ Restart the autofs service:
     $ sudo service autofs restart
 
 
-Reboot both machines, LAPTOP and PI and login with user PETER on both.
+Reboot both machines, LAPTOP and PI and login with user PETER on your PI.
 You should now have PETER's `home` dir available on PI at `/import/LAPTOP/PETER/`. Now you can use this directory as a backup source for *vhpi*. Yay! :D
