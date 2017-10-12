@@ -2,15 +2,15 @@
 
 Let's say you have a machine called LAPTOP and you want to share the `home` directory of user PETER with your Pi via NFS (Network File System).
 
-### The Result
+## The Result
 
 In this tutorial you'll use NFS to share PETER's `home` directory with the Pi, so that it will be available on the PI at `/import/LAPTOP/PETER/home/` and we'll use `autofs` to automatically mount the `home` directory on the Pi, whenever LAPTOP is available.
 
-### Step by Step Guide
+## Step by Step Guide
 
 In this tutorial we assue LAPTOP has the ip `192.168.178.20` and PI has the ip `192.168.178.10`. Just replace them with your own ip's. Of cause replace user PETER with your user as well.
 
-#### Create identical users.
+### Create identical users.
 
 In order to prevent permission errors you should have user PETER available on both the LAPTOP and your PI, with the same uid (user id) and gid (group id).
 
@@ -24,7 +24,7 @@ Create user PETER on PI:
 
     $ sudo adduser PETER --uid 2000
 
-#### Export `home` dir on LAPTOP
+### Export `home` dir on LAPTOP
 
 Now we need to setup an NFS server on the laptop to *export* the home directory. Run the following commands on LAPTOP.
 
@@ -68,7 +68,7 @@ Now run these commands:
 
 Your `home` dir should now be ready for import on your PI.
 
-#### Import `home` dir on PI:
+### Import `home` dir on PI:
 
 Now we need to import the exported home directory on the PI. Run the following commands on your PI.
 
