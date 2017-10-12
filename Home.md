@@ -2,7 +2,7 @@
 
 ### Changelog
 
-* [Changelog](https://github.com/feluxe/very_hungry_pi/blob/2.0/DEVNOTES.md)
+* [Link to CHANGELOG.md file in Repo.](https://github.com/feluxe/very_hungry_pi/blob/2.0/CHANGELOG.md)
 
 ### Tutorials
 * [Install Python3.X from source on a Raspberry Pi (Raspbian)](https://github.com/feluxe/very_hungry_pi/wiki/Install-Python3.X-from-source-on-a-Raspberry-Pi-(Raspbian))
