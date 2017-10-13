@@ -64,7 +64,7 @@ Now run these commands:
     $ sudo service nfs-kernel-server restart
 
 
-Your `home` dir should now be ready for import on your PI.
+Your `home` dir should now be ready to get imported by your PI.
 
 ### Import `home` dir on PI:
 
