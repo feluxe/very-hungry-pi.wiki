@@ -8,7 +8,7 @@ In this tutorial you'll use NFS to share PETER's `home` directory with the Pi, s
 
 ## Step by Step Guide
 
-In this tutorial we assue LAPTOP has the ip `192.168.178.20` and PI has the ip `192.168.178.10`. Just replace them with your own ip's. Of cause replace user PETER with your user as well.
+In this tutorial we assume LAPTOP has the ip `192.168.178.20` and PI has the ip `192.168.178.10`. Just replace them with your own ip's. Of cause replace user PETER with your user as well.
 
 ### Create identical users.
 
