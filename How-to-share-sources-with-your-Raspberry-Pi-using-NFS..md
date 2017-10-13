@@ -26,7 +26,7 @@ Create user PETER on PI:
 
 ### Export `home` dir on LAPTOP
 
-Now we need to setup an NFS server on the laptop to *export* the home directory. Run the following commands on LAPTOP.
+Now we need to setup an NFS server on LAPTOP to *export* the home directory. Run the following commands on LAPTOP:
 
 Install packages:
 
